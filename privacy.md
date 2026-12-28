@@ -18,4 +18,4 @@
 
 ---
 
-Questions / 問題：[Issues](https://github.com/aeronan/mossdown/issues)
+Questions / 問題：[support@quietdebug.com](mailto:support@quietdebug.com)
